@@ -22,7 +22,7 @@
     he: { nameAr: 'الهيليوم', formula: 'He', molarMass: 4.0026e-3, diatomic: false },
     n2: { nameAr: 'النيتروجين', formula: 'N2', molarMass: 28.014e-3, diatomic: true },
     o2: { nameAr: 'الأكسجين', formula: 'O2', molarMass: 31.998e-3, diatomic: true },
-    co2: { nameAr: 'ثاني أكسيد الكربون', formula: 'CO2', molarMass: 44.01e-3, diatomic: false }
+    co2: { nameAr: 'ثاني أكسيد الكربون', formula: 'CO2', molarMass: 44.01e-3, diatomic: true }
   };
 
   function fail(message) { throw new Error(message); }
@@ -67,7 +67,7 @@
     var g = gas(key);
     var t = temp(tempK);
     var perMolecule = 1.5 * K * t;
-    var degrees = g.diatomic ? 5 : 3;
+    var degrees = g.diatomic ? 5 : 3;  // a linear molecule rotates too, so 5 for CO2 as well as for the diatomic gases
     var perMole = degrees / 2 * R * t;
     return {
       perMoleculeJ: perMolecule,
