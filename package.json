@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-kinetic-theory-of-gases",
+  "version": "1.0.0",
+  "description": "Kinetic theory of gases in Arabic: molecular speeds, mean kinetic energy, number density from pressure, and Graham's law of diffusion - a Thanawiya physics study tool by Amer Karim",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "kinetic theory", "gases", "rms speed", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
